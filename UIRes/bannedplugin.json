@@ -577,7 +577,7 @@
   },
   {
     "Name": "DcTraveler",
-    "AssemblyVersion": "2.0.1.0",
-    "Reason": "Avoid conflict"
+    "AssemblyVersion": "2.0.3.0",
+    "Reason": "大区自由匹配已实装，DcTraveler 已停止维护，请卸载本插件。"
   }
 ]
