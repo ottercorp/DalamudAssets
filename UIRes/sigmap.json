@@ -1,0 +1,28 @@
+{
+    "schemaVersion": 1,
+    "gameVersion": "2026.11.25.0000.0000",
+    "revision": 1,
+    "generatedAt": "2026-12-03T15:00:00Z",
+    "sources": {
+        "ffcsUpstream": "7a01d7b1af981801f11367ee0c7e939bb9d9dc1a",
+        "ffcsCn": "8e4cbd976"
+    },
+    "entries": [
+        {
+            "name": "QoLBar.RaptureShellModule.ExecuteMacro.NumCopiedMacroLines",
+            "kind": "text",
+            "global": "48 8D 73 70 BB ?? 00 00 00",
+            "cn": "48 8D 77 70 BF ?? 00 00 00",
+            "source": "manual-raw",
+            "unique": true,
+            "staticSafe": false,
+            "checks": [
+                {
+                    "offset": 5,
+                    "bytes": "0F"
+                }
+            ],
+            "note": "Mid-function signature inside RaptureShellModule.ExecuteMacro. QoLBar adds 0x5 and writes the macro line count into the immediate operand; the CN build uses rdi instead of rbx, both mov instructions stay 5 bytes."
+        }
+    ]
+}

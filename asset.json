@@ -1,5 +1,5 @@
 {
-    "Version": 121,
+    "Version": 122,
     "Assets": [
         {
             "Url": "https://raw.githubusercontent.com/ottercorp/DalamudAssets/cn/UIRes/serveropcode.json",
@@ -20,6 +20,11 @@
             "Url": "https://raw.githubusercontent.com/ottercorp/DalamudAssets/cn/UIRes/cheatplugin.json",
             "FileName": "UIRes/cheatplugin.json",
             "Hash": "D8960CBE7C92B5DD87EB8C4E75B02797133185E5"
+        },
+        {
+            "Url": "https://raw.githubusercontent.com/ottercorp/DalamudAssets/cn/UIRes/sigmap.json",
+            "FileName": "UIRes/sigmap.json",
+            "Hash": "C41C66A10775F6600416D32A64D2636A73F64DE8"
         },
         {
             "Url": "https://mirrors.ustc.edu.cn/CTAN/fonts/notocjksc/NotoSansCJKsc-Medium.otf",
